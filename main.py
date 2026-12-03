@@ -38,8 +38,8 @@ OUTPUT_PATH = os.path.join(OUTPUT_DIR, "entry.txt")
 def main() -> None:
     if not os.path.isdir(OUTPUT_DIR):
         os.makedirs(OUTPUT_DIR, mode=0o755)
-    with open(OUTPUT_PATH, "w", encoding="utf-8", newline="\n") as f:
-        f.write(ENTRY)
+    with open(OUTPUT_PATH, "w", encoding="utf-8", newline="\n") as out_file:
+        out_file.write(ENTRY)
     os.chmod(OUTPUT_PATH, 0o644)
 
 
